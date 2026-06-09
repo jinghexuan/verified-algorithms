@@ -1,0 +1,7 @@
+// import {
+//   "username/verified_algorithms" @lib,
+// }
+
+options(
+  "is-main": true,
+)
